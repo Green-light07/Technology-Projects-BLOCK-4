@@ -30,6 +30,7 @@ In 2025 amazon saw a 16% increase in carbon emissions due the company's expansio
 ### 2.2 LB vs MB in practice (2–4 sentences)
 *Explain the difference between **location‑based (LB)** and **market‑based (MB)** emissions for electricity, and why LB is the right view for **engineering choices** (region/time). If available, add one sentence referencing your operator’s cloud carbon tooling (e.g., AWS CCFT, Google Carbon Footprint, Azure Carbon Optimisation) and what it shows.*
 
+The difference between LB and MB is the way they calculate energy consumption. For LB it multiples consumption by the published average grid emission factors for the jurisdiction supplying the meter. for MB it uses supplier-specific or contractual instrument factors for matched consumption, with a residual mix factor applied to unmatched portions.
 
 ### 2.3 Risks & trade‑offs (grid & water) (≈1 paragraph)
 *Discuss siting/latency vs. carbon trade‑offs and **water** considerations (evaporative vs air/refrigerant cooling; potential **peak‑day water spikes**). Cite at least **two** sources here.*

@@ -4,8 +4,8 @@
 > **Instructions**: Work in **pairs**. Use this template to write your 2–3 page Markdown report. Replace all prompts with your content and delete helper text.
 
 First, choose:
-- **One data‑centre operator** (e.g., AWS, Azure/Microsoft, Google, Equinix, Digital Realty, OVH) and
-- **One digital platform** (e.g., YouTube, Instagram, Netflix, TikTok, X, or a generative‑AI service).
+ AWS 
+ YouTube 
 
 > Keep claims grounded in the companies’ published reports or reputable analyses. **Link and cite every number.**
 
@@ -14,18 +14,22 @@ First, choose:
 ## 1) Executive summary (≈150 words)
 *Give one‑sentence findings for (a) the data‑centre operator or (b) the digital platform. State the single most impactful improvement you recommend to each, with one reason why it would help.*
 
+In 2025 amazon saw a 16% increase in carbon emissions due the company's expansion of data centres globally. Due the data center expansion electricity related emissions have gone up by 34 percent. while the carbon and electricity based emissions have increased the average power usage effectiveness of 1.14 is under the average of 1.25 but still not on the levels of some competitors like Google how have reported a usage effectiveness of 1.09. Another thing to note is the water usage effectiveness improving by 20 percent year-on-year and is on track to becoming water positive by 2030. From looking that how Amazon is doing their main focus should be on reducing their carbon emissions while making sure that they are staying on track of their goal of becoming water positive by 2030.
+(https://www.datacenterdynamics.com/en/news/amazons-carbon-emissions-grow-by-16-percent-in-2025-on-the-back-of-record-data-center-capacity-additions/)
 ---
 
-## 2) Case A — Data‑centre operator: <Operator name>
+## 2) Case A — Data‑centre operator: <AWS>
 
 ### 2.1 What they report (energy, carbon by scope, water)
 *Bullet the most recent **quantitative** facts the operator discloses. Include any notes on Scope 1/2/3, renewable/clean‑power strategy, and **water** (e.g., WUE or water‑reduction initiatives). Each item should end with an inline citation link.*
 
-- Example: "Scope 2 (location‑based) trend in region X …" (source)
-- Example: "Water reporting / WUE (if published) …" (source)
+-AWS and a PUE score of 1.14(https://sustainability.aboutamazon.com/products-services/aws-cloud#increasing-efficiency)
+-AWS  has WUE of 0.12 litres of water withdrawn per kilowatt-hour of IT Load (L/kWh) in 2025 (https://sustainability.aboutamazon.com/products-services/aws-cloud#increasing-efficiency)
+-100% of electricity consumed by Amazon was matched with renewable energy sources in 2025. Making it the third year in a row they have achieved this (https://sustainability.aboutamazon.com/products-services/aws-cloud#carbon-free-energy)
 
 ### 2.2 LB vs MB in practice (2–4 sentences)
 *Explain the difference between **location‑based (LB)** and **market‑based (MB)** emissions for electricity, and why LB is the right view for **engineering choices** (region/time). If available, add one sentence referencing your operator’s cloud carbon tooling (e.g., AWS CCFT, Google Carbon Footprint, Azure Carbon Optimisation) and what it shows.*
+
 
 ### 2.3 Risks & trade‑offs (grid & water) (≈1 paragraph)
 *Discuss siting/latency vs. carbon trade‑offs and **water** considerations (evaporative vs air/refrigerant cooling; potential **peak‑day water spikes**). Cite at least **two** sources here.*
